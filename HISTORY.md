@@ -29,3 +29,7 @@ Importado em 16/12/2026. As datas são dos artefatos locais, sem garantia de pub
 | 2026-12-03 | [cpm-hotkeys-3.2.0.jar](https://github.com/mforgedesign/cpm-hotkeys/releases/download/archive-2026-12-16/cpm-hotkeys-3.2.0.jar) | 0de9253c716a7a0fd87c424fbee38ac297c445c06102ea6cfa957d9ab5629ee4 |
 | 2026-12-04 | [cpm-hotkeys-3.3.0.jar](https://github.com/mforgedesign/cpm-hotkeys/releases/download/archive-2026-12-16/cpm-hotkeys-3.3.0.jar) | 4753865d2fdef8925c3a2feb3f5c3c2491d926b965a9d477a5ef23396de1d696 |
 | 2026-12-13 | [cpm-hotkeys-3.4.0.jar](https://github.com/mforgedesign/cpm-hotkeys/releases/download/archive-2026-12-16/cpm-hotkeys-3.4.0.jar) | f9c15a06d0cd215b6ff828590e84ece4a8bad0380d7ca3a5a3aa686267e30d8e |
+| 2026-11-04 | [cpm-hotkeys-2.7.4.jar](https://github.com/mforgedesign/cpm-hotkeys/releases/download/archive-2026-12-16/cpm-hotkeys-2.7.4.jar) | 17be7c910045145dba9db710e92d03b3b9c5ef0cd19082b3a383ee4ad731503a |
+| 2026-11-06 | [cpm-hotkeys-2.10.2.jar](https://github.com/mforgedesign/cpm-hotkeys/releases/download/archive-2026-12-16/cpm-hotkeys-2.10.2.jar) | f394c742e748821d2567e85d4817771d448b56845d0c470edb05ca0051fb88a9 |
+
+2.7.4 and 2.10.2 were recovered from local backups. One representative build per version is included. Their original publication date is unknown.
