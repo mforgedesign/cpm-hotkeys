@@ -1,5 +1,7 @@
 # CPM Hotkeys · Community
 
+[Historical builds · Histórico de versões](HISTORY.md)
+
 Keyboard shortcuts and model selection for Customizable Player Models.
 
 Configure atalhos para trocar modelos CPM no jogo.
